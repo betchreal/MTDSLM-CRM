@@ -1,0 +1,7 @@
+echo "Linting..."
+npm run lint || exit 1
+echo "Formatting..."
+npm run format || exit 1
+
+echo "Running backend unit tests..."
+npm run test:back:unit || exit 1
